@@ -22,6 +22,19 @@ const INITIAL_FORM: FormState = {
 };
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const DEFAULT_SUBJECT = 'Portfolio Contact';
+
+function buildGmailComposeUrl(values: FormState): string {
+  const base = `https://mail.google.com/mail/?view=cm&fs=1&to=${PROFILE.email}`;
+  const subject = encodeURIComponent(values.subject.trim() || DEFAULT_SUBJECT);
+  const parts = [
+    values.name.trim() ? `Name: ${values.name.trim()}` : '',
+    values.email.trim() ? `Email: ${values.email.trim()}` : '',
+    values.message.trim(),
+  ].filter(Boolean);
+  const bodyParam = parts.length > 0 ? `&body=${encodeURIComponent(parts.join('\n\n'))}` : '';
+  return `${base}&su=${subject}${bodyParam}`;
+}
 
 export function Contact() {
   const [form, setForm] = useState<FormState>(INITIAL_FORM);
@@ -69,27 +82,42 @@ export function Contact() {
       return;
     }
 
-    const subject = encodeURIComponent(form.subject.trim());
-    const body = encodeURIComponent(
-      `Name: ${form.name.trim()}\nEmail: ${form.email.trim()}\n\n${form.message.trim()}`
-    );
-    const mailtoUrl = `mailto:${PROFILE.email}?subject=${subject}&body=${body}`;
-
-    window.location.href = mailtoUrl;
+    const gmailUrl = buildGmailComposeUrl(form);
+    window.open(gmailUrl, '_blank', 'noopener,noreferrer');
 
     setStatusMessage({
       type: 'info',
-      text: `Your email client has been prompted with a pre-filled draft to ${PROFILE.email}. If it did not open automatically, please use the "Email Me" button or copy the address directly.`,
+      text: `Gmail compose has been opened in a new tab with your message to ${PROFILE.email}. If your browser blocked the popup, click "Email Me" or "Copy Email Address".`,
     });
   };
 
   const handleCopyEmail = async () => {
     try {
-      await navigator.clipboard.writeText(PROFILE.email);
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(PROFILE.email);
+      } else {
+        const helper = document.createElement('textarea');
+        helper.value = PROFILE.email;
+        helper.setAttribute('readonly', '');
+        helper.style.position = 'absolute';
+        helper.style.left = '-9999px';
+        document.body.appendChild(helper);
+        helper.select();
+        document.execCommand('copy');
+        document.body.removeChild(helper);
+      }
       setCopied(true);
-      window.setTimeout(() => setCopied(false), 2200);
+      setStatusMessage({
+        type: 'info',
+        text: `Copied ${PROFILE.email} to your clipboard.`,
+      });
+      window.setTimeout(() => setCopied(false), 2600);
     } catch {
       setCopied(false);
+      setStatusMessage({
+        type: 'error',
+        text: `Unable to copy automatically. Please copy ${PROFILE.email} directly.`,
+      });
     }
   };
 
@@ -161,7 +189,9 @@ export function Contact() {
                     Email
                   </p>
                   <a
-                    href={`mailto:${PROFILE.email}`}
+                    href={buildGmailComposeUrl(INITIAL_FORM)}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="block break-all text-sm sm:text-base text-[#FAF7F2] hover:text-[#E6DDF7] underline decoration-white/25 underline-offset-4 mt-0.5"
                   >
                     {PROFILE.email}
@@ -172,7 +202,9 @@ export function Contact() {
 
             <div className="flex flex-wrap gap-3 pt-2">
               <a
-                href={`mailto:${PROFILE.email}`}
+                href={buildGmailComposeUrl(form)}
+                target="_blank"
+                rel="noopener noreferrer"
                 data-cursor="magnetic"
                 className="inline-flex items-center gap-2 rounded-full bg-[#CA0511] px-5 py-3 text-sm font-semibold text-[#FAF7F2] transition-transform duration-300 hover:-translate-y-0.5 hover:bg-[#e10a18] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E6DDF7]"
               >
@@ -189,16 +221,25 @@ export function Contact() {
                 {copied ? (
                   <>
                     <Check className="h-4 w-4 text-[#E6DDF7]" />
-                    <span>Copied</span>
+                    <span>Email Copied!</span>
                   </>
                 ) : (
                   <>
                     <Copy className="h-4 w-4" />
-                    <span>Copy Email</span>
+                    <span>Copy Email Address</span>
                   </>
                 )}
               </button>
             </div>
+            {copied && (
+              <p
+                role="status"
+                aria-live="polite"
+                className="text-xs font-mono-tag text-[#E6DDF7]"
+              >
+                Copied {PROFILE.email} to clipboard.
+              </p>
+            )}
 
             <div className="border-t border-white/12 pt-6 space-y-3">
               <p className="font-mono-tag text-[10px] uppercase tracking-[0.16em] text-white/50">
@@ -208,7 +249,7 @@ export function Contact() {
             </div>
           </motion.div>
 
-          {/* Contact Form (mailto fallback, honest delivery messaging) */}
+          {/* Contact Form (Gmail compose integration, no backend) */}
           <motion.div
             initial="hidden"
             whileInView="visible"
@@ -352,8 +393,7 @@ export function Contact() {
 
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
                 <p className="text-xs text-[#19171B]/55">
-                  Submitting validates your message and opens your default email app via{' '}
-                  <code className="font-mono-tag">mailto:</code>.
+                  Submitting validates your message and opens Gmail compose in a new tab.
                 </p>
                 <button
                   type="submit"
@@ -361,7 +401,7 @@ export function Contact() {
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-[#19171B] px-7 py-3.5 text-sm font-semibold text-[#FAF7F2] transition-all duration-300 hover:bg-[#CA0511] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#CA0511]"
                 >
                   <Send className="h-4 w-4" />
-                  <span>Compose Email</span>
+                  <span>Open in Gmail</span>
                 </button>
               </div>
             </form>
