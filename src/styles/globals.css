@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-cream: #FAF7F2;
+  --color-charcoal: #19171B;
+  --color-lavender: #E6DDF7;
+  --color-lavender-deep: #C5B0F0;
+  --color-muted-pink: #E89BAE;
+  --color-crimson: #CA0511;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAF7F2;
+    color: #19171B;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  /* Hide native cursor only when custom fine-pointer cursor is active */
+  @media (pointer: fine) {
+
+    html.has-custom-cursor,
+    html.has-custom-cursor body,
+    html.has-custom-cursor a,
+    html.has-custom-cursor button,
+    html.has-custom-cursor [role="button"] {
+      cursor: none !important;
+    }
+
+    html.has-custom-cursor input,
+    html.has-custom-cursor textarea {
+      cursor: text !important;
+    }
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tag {
+  font-family: var(--font-mono);
+}
+
+/* Subtle editorial paper grain */
+.studio-grain {
+  background-image: radial-gradient(rgba(25, 23, 27, 0.045) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+/* Seamless edge blend for the 16:9 full-head anime character canvas:
+   top fade (0-6%) sits safely inside the 16%+ clear red headroom above the hair,
+   leaving the complete head, hair crown, halo, face, and shoulders 100% solid. */
+.character-stage-mask {
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0%, #000 7%, #000 93%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 6%, #000 88%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent 0%, #000 7%, #000 93%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 6%, #000 88%, transparent 100%);
+  mask-composite: intersect;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

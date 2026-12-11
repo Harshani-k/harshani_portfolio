@@ -1,0 +1,437 @@
+{
+  "sourceVideo": "Character_gaze_tracking_animation_39350ff0.mp4",
+  "sourceWidth": 1280,
+  "sourceHeight": 720,
+  "fps": 24.0,
+  "frameCount": 192,
+  "backgroundColor": "#7f0c0f",
+  "centerFrame": "/frames/center.webp",
+  "availablePoses": [
+    "center",
+    "right",
+    "upper-right",
+    "up",
+    "upper-left",
+    "left",
+    "lower-left",
+    "down"
+  ],
+  "missingPoses": [
+    "lower-right"
+  ],
+  "frames": [
+    {
+      "file": "/frames/frame_000.webp",
+      "sourceFrame": 20,
+      "angleRad": 0.0,
+      "angleDeg": 0.0,
+      "pose": "right"
+    },
+    {
+      "file": "/frames/frame_001.webp",
+      "sourceFrame": 23,
+      "angleRad": -0.06981,
+      "angleDeg": -4.0,
+      "pose": "right"
+    },
+    {
+      "file": "/frames/frame_002.webp",
+      "sourceFrame": 26,
+      "angleRad": -0.13963,
+      "angleDeg": -8.0,
+      "pose": "right"
+    },
+    {
+      "file": "/frames/frame_003.webp",
+      "sourceFrame": 29,
+      "angleRad": -0.20944,
+      "angleDeg": -12.0,
+      "pose": "right"
+    },
+    {
+      "file": "/frames/frame_004.webp",
+      "sourceFrame": 32,
+      "angleRad": -0.27925,
+      "angleDeg": -16.0,
+      "pose": "right"
+    },
+    {
+      "file": "/frames/frame_005.webp",
+      "sourceFrame": 35,
+      "angleRad": -0.34907,
+      "angleDeg": -20.0,
+      "pose": "right"
+    },
+    {
+      "file": "/frames/frame_006.webp",
+      "sourceFrame": 38,
+      "angleRad": -0.41888,
+      "angleDeg": -24.0,
+      "pose": "right"
+    },
+    {
+      "file": "/frames/frame_007.webp",
+      "sourceFrame": 39,
+      "angleRad": -0.48869,
+      "angleDeg": -28.0,
+      "pose": "upper-right"
+    },
+    {
+      "file": "/frames/frame_008.webp",
+      "sourceFrame": 41,
+      "angleRad": -0.57596,
+      "angleDeg": -33.0,
+      "pose": "upper-right"
+    },
+    {
+      "file": "/frames/frame_009.webp",
+      "sourceFrame": 44,
+      "angleRad": -0.70686,
+      "angleDeg": -40.5,
+      "pose": "upper-right"
+    },
+    {
+      "file": "/frames/frame_010.webp",
+      "sourceFrame": 47,
+      "angleRad": -0.83776,
+      "angleDeg": -48.0,
+      "pose": "upper-right"
+    },
+    {
+      "file": "/frames/frame_011.webp",
+      "sourceFrame": 50,
+      "angleRad": -0.96866,
+      "angleDeg": -55.5,
+      "pose": "upper-right"
+    },
+    {
+      "file": "/frames/frame_012.webp",
+      "sourceFrame": 53,
+      "angleRad": -1.09956,
+      "angleDeg": -63.0,
+      "pose": "upper-right"
+    },
+    {
+      "file": "/frames/frame_013.webp",
+      "sourceFrame": 55,
+      "angleRad": -1.18682,
+      "angleDeg": -68.0,
+      "pose": "upper-right"
+    },
+    {
+      "file": "/frames/frame_014.webp",
+      "sourceFrame": 56,
+      "angleRad": -1.25664,
+      "angleDeg": -72.0,
+      "pose": "up"
+    },
+    {
+      "file": "/frames/frame_015.webp",
+      "sourceFrame": 59,
+      "angleRad": -1.36136,
+      "angleDeg": -78.0,
+      "pose": "up"
+    },
+    {
+      "file": "/frames/frame_016.webp",
+      "sourceFrame": 62,
+      "angleRad": -1.46608,
+      "angleDeg": -84.0,
+      "pose": "up"
+    },
+    {
+      "file": "/frames/frame_017.webp",
+      "sourceFrame": 65,
+      "angleRad": -1.5708,
+      "angleDeg": -90.0,
+      "pose": "up"
+    },
+    {
+      "file": "/frames/frame_018.webp",
+      "sourceFrame": 68,
+      "angleRad": -1.67552,
+      "angleDeg": -96.0,
+      "pose": "up"
+    },
+    {
+      "file": "/frames/frame_019.webp",
+      "sourceFrame": 71,
+      "angleRad": -1.78024,
+      "angleDeg": -102.0,
+      "pose": "up"
+    },
+    {
+      "file": "/frames/frame_020.webp",
+      "sourceFrame": 74,
+      "angleRad": -1.88496,
+      "angleDeg": -108.0,
+      "pose": "up"
+    },
+    {
+      "file": "/frames/frame_021.webp",
+      "sourceFrame": 75,
+      "angleRad": -1.95477,
+      "angleDeg": -112.0,
+      "pose": "upper-left"
+    },
+    {
+      "file": "/frames/frame_022.webp",
+      "sourceFrame": 77,
+      "angleRad": -2.02126,
+      "angleDeg": -115.81,
+      "pose": "upper-left"
+    },
+    {
+      "file": "/frames/frame_023.webp",
+      "sourceFrame": 80,
+      "angleRad": -2.12099,
+      "angleDeg": -121.52,
+      "pose": "upper-left"
+    },
+    {
+      "file": "/frames/frame_024.webp",
+      "sourceFrame": 82,
+      "angleRad": -2.18748,
+      "angleDeg": -125.33,
+      "pose": "upper-left"
+    },
+    {
+      "file": "/frames/frame_025.webp",
+      "sourceFrame": 85,
+      "angleRad": -2.28721,
+      "angleDeg": -131.05,
+      "pose": "upper-left"
+    },
+    {
+      "file": "/frames/frame_026.webp",
+      "sourceFrame": 88,
+      "angleRad": -2.38695,
+      "angleDeg": -136.76,
+      "pose": "upper-left"
+    },
+    {
+      "file": "/frames/frame_027.webp",
+      "sourceFrame": 90,
+      "angleRad": -2.45343,
+      "angleDeg": -140.57,
+      "pose": "upper-left"
+    },
+    {
+      "file": "/frames/frame_028.webp",
+      "sourceFrame": 93,
+      "angleRad": -2.55317,
+      "angleDeg": -146.29,
+      "pose": "upper-left"
+    },
+    {
+      "file": "/frames/frame_029.webp",
+      "sourceFrame": 96,
+      "angleRad": -2.6529,
+      "angleDeg": -152.0,
+      "pose": "upper-left"
+    },
+    {
+      "file": "/frames/frame_030.webp",
+      "sourceFrame": 97,
+      "angleRad": -2.72271,
+      "angleDeg": -156.0,
+      "pose": "left"
+    },
+    {
+      "file": "/frames/frame_031.webp",
+      "sourceFrame": 100,
+      "angleRad": -2.82743,
+      "angleDeg": -162.0,
+      "pose": "left"
+    },
+    {
+      "file": "/frames/frame_032.webp",
+      "sourceFrame": 102,
+      "angleRad": -2.89725,
+      "angleDeg": -166.0,
+      "pose": "left"
+    },
+    {
+      "file": "/frames/frame_033.webp",
+      "sourceFrame": 105,
+      "angleRad": -3.00197,
+      "angleDeg": -172.0,
+      "pose": "left"
+    },
+    {
+      "file": "/frames/frame_034.webp",
+      "sourceFrame": 108,
+      "angleRad": -3.10669,
+      "angleDeg": -178.0,
+      "pose": "left"
+    },
+    {
+      "file": "/frames/frame_035.webp",
+      "sourceFrame": 110,
+      "angleRad": 3.10669,
+      "angleDeg": 178.0,
+      "pose": "left"
+    },
+    {
+      "file": "/frames/frame_036.webp",
+      "sourceFrame": 113,
+      "angleRad": 3.00197,
+      "angleDeg": 172.0,
+      "pose": "left"
+    },
+    {
+      "file": "/frames/frame_037.webp",
+      "sourceFrame": 115,
+      "angleRad": 2.93215,
+      "angleDeg": 168.0,
+      "pose": "left"
+    },
+    {
+      "file": "/frames/frame_038.webp",
+      "sourceFrame": 118,
+      "angleRad": 2.82743,
+      "angleDeg": 162.0,
+      "pose": "left"
+    },
+    {
+      "file": "/frames/frame_039.webp",
+      "sourceFrame": 119,
+      "angleRad": 2.75762,
+      "angleDeg": 158.0,
+      "pose": "lower-left"
+    },
+    {
+      "file": "/frames/frame_040.webp",
+      "sourceFrame": 121,
+      "angleRad": 2.69362,
+      "angleDeg": 154.33,
+      "pose": "lower-left"
+    },
+    {
+      "file": "/frames/frame_041.webp",
+      "sourceFrame": 124,
+      "angleRad": 2.59763,
+      "angleDeg": 148.83,
+      "pose": "lower-left"
+    },
+    {
+      "file": "/frames/frame_042.webp",
+      "sourceFrame": 126,
+      "angleRad": 2.53364,
+      "angleDeg": 145.17,
+      "pose": "lower-left"
+    },
+    {
+      "file": "/frames/frame_043.webp",
+      "sourceFrame": 129,
+      "angleRad": 2.43764,
+      "angleDeg": 139.67,
+      "pose": "lower-left"
+    },
+    {
+      "file": "/frames/frame_044.webp",
+      "sourceFrame": 132,
+      "angleRad": 2.34165,
+      "angleDeg": 134.17,
+      "pose": "lower-left"
+    },
+    {
+      "file": "/frames/frame_045.webp",
+      "sourceFrame": 135,
+      "angleRad": 2.24566,
+      "angleDeg": 128.67,
+      "pose": "lower-left"
+    },
+    {
+      "file": "/frames/frame_046.webp",
+      "sourceFrame": 138,
+      "angleRad": 2.14966,
+      "angleDeg": 123.17,
+      "pose": "lower-left"
+    },
+    {
+      "file": "/frames/frame_047.webp",
+      "sourceFrame": 140,
+      "angleRad": 2.08567,
+      "angleDeg": 119.5,
+      "pose": "lower-left"
+    },
+    {
+      "file": "/frames/frame_048.webp",
+      "sourceFrame": 143,
+      "angleRad": 1.98968,
+      "angleDeg": 114.0,
+      "pose": "lower-left"
+    },
+    {
+      "file": "/frames/frame_049.webp",
+      "sourceFrame": 144,
+      "angleRad": 1.91986,
+      "angleDeg": 110.0,
+      "pose": "down"
+    },
+    {
+      "file": "/frames/frame_050.webp",
+      "sourceFrame": 146,
+      "angleRad": 1.87997,
+      "angleDeg": 107.71,
+      "pose": "down"
+    },
+    {
+      "file": "/frames/frame_051.webp",
+      "sourceFrame": 149,
+      "angleRad": 1.82013,
+      "angleDeg": 104.29,
+      "pose": "down"
+    },
+    {
+      "file": "/frames/frame_052.webp",
+      "sourceFrame": 151,
+      "angleRad": 1.78024,
+      "angleDeg": 102.0,
+      "pose": "down"
+    },
+    {
+      "file": "/frames/frame_053.webp",
+      "sourceFrame": 154,
+      "angleRad": 1.7204,
+      "angleDeg": 98.57,
+      "pose": "down"
+    },
+    {
+      "file": "/frames/frame_054.webp",
+      "sourceFrame": 156,
+      "angleRad": 1.6805,
+      "angleDeg": 96.29,
+      "pose": "down"
+    },
+    {
+      "file": "/frames/frame_055.webp",
+      "sourceFrame": 159,
+      "angleRad": 1.62066,
+      "angleDeg": 92.86,
+      "pose": "down"
+    },
+    {
+      "file": "/frames/frame_056.webp",
+      "sourceFrame": 161,
+      "angleRad": 1.58077,
+      "angleDeg": 90.57,
+      "pose": "down"
+    },
+    {
+      "file": "/frames/frame_057.webp",
+      "sourceFrame": 163,
+      "angleRad": 1.54088,
+      "angleDeg": 88.29,
+      "pose": "down"
+    },
+    {
+      "file": "/frames/frame_058.webp",
+      "sourceFrame": 165,
+      "angleRad": 1.50098,
+      "angleDeg": 86.0,
+      "pose": "down"
+    }
+  ]
+}
