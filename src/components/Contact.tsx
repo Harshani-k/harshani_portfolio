@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { AlertCircle, ArrowUpRight, Check, Copy, Mail, MapPin, Send } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 import { cardRevealVariant, fadeUpVariant } from '../utils/animation';
+import { SocialLinks } from './SocialLinks';
 
 interface FormState {
   name: string;
@@ -197,6 +198,13 @@ export function Contact() {
                   </>
                 )}
               </button>
+            </div>
+
+            <div className="border-t border-white/12 pt-6 space-y-3">
+              <p className="font-mono-tag text-[10px] uppercase tracking-[0.16em] text-white/50">
+                Social Profiles
+              </p>
+              <SocialLinks variant="contact" />
             </div>
           </motion.div>
 

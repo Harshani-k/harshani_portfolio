@@ -1,4 +1,5 @@
 import { PROFILE } from '../data/portfolioData';
+import { SocialLinks } from './SocialLinks';
 
 export function Footer() {
   return (
@@ -22,6 +23,8 @@ export function Footer() {
           >
             {PROFILE.email}
           </a>
+          <span className="text-white/30">·</span>
+          <SocialLinks variant="footer" />
         </div>
       </div>
     </footer>

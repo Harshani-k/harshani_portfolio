@@ -3,6 +3,7 @@ import { ArrowDownRight, Mail, MapPin, Sparkles } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 import { STUDIO_EASE } from '../utils/animation';
 import { CursorTrackingCharacter } from './CursorTrackingCharacter';
+import { SocialLinks } from './SocialLinks';
 
 export function Hero() {
   const scrollToSection = (id: string) => {
@@ -94,6 +95,10 @@ export function Hero() {
                 <Mail className="h-4 w-4 text-[#E6DDF7]" />
                 <span>Let&apos;s Connect</span>
               </button>
+
+              <span aria-hidden="true" className="hidden sm:block h-6 w-px bg-[#FAF7F2]/25" />
+
+              <SocialLinks variant="hero" />
             </motion.div>
           </div>
 

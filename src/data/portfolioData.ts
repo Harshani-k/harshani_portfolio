@@ -19,6 +19,28 @@ export interface PortfolioItem {
   dimensionsLabel: string;
 }
 
+export interface SocialLinkItem {
+  id: 'github' | 'linkedin';
+  name: string;
+  url: string;
+  ariaLabel: string;
+}
+
+export const SOCIAL_LINKS: readonly SocialLinkItem[] = [
+  {
+    id: 'github',
+    name: 'GitHub',
+    url: 'https://github.com/Harshani-k',
+    ariaLabel: 'Visit GitHub Profile',
+  },
+  {
+    id: 'linkedin',
+    name: 'LinkedIn',
+    url: 'https://www.linkedin.com/in/harshani-kannan',
+    ariaLabel: 'Visit LinkedIn Profile',
+  },
+] as const;
+
 export const PROFILE = {
   name: 'Harshani K',
   roles: ['Graphic Designer', 'Creative Designer'],
